@@ -558,7 +558,7 @@
         // Base de Datos en Memoria de Sesión
         // -------------------------------------------------------------
         let dbUsers = {
-            "77665544": { name: "Alison Saenz", dni: "77665544", phone: "945612348", birth: "2000-06-15", pass: "usuario1234" }
+            "77665544": { name: "Moises Lazo", dni: "77665544", phone: "945612348", birth: "2000-06-15", pass: "usuario1234" }
         };
         let activeUser = null;
         let appointmentList = [];
@@ -849,7 +849,7 @@
             container.innerHTML = "";
             selectedHour = "";
 
-            let startMin = selectedShift === "Mañana" ? 6 * 60 : 13 * 60;
+            let startMin = selectedShift === "Mañana" ? 7 * 60 : 13 * 60;
             const endMin = selectedShift === "Mañana" ? 12 * 60 : 19 * 60;
 
             while (startMin < endMin) {
